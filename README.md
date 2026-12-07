@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:rramprasan07@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:ramprasanrp@proton.me"><img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
   <a href="https://github.com/rramprasan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=rramprasan&label=Profile%20Views&color=F05340&style=for-the-badge" />
 </p>
@@ -134,4 +134,4 @@ With 5+ years of experience, I've shipped production ERPs, sales platforms, insu
 
 ## 🤝 Let's Connect
 
-Always happy to talk about Laravel, React, Android, or interesting projects. Reach out at **rramprasan07@gmail.com** 📬
+Always happy to talk about Laravel, React, Android, or interesting projects. Reach out at **ramprasanrp@proton.me** 📬
