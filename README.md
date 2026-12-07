@@ -1,11 +1,15 @@
 <!-- Replace YOUR_LINKEDIN with your LinkedIn profile ID -->
 
 <h1 align="center">Hey, I'm Ramprasan R P 👋</h1>
-<h3 align="center">Full Stack Software Developer | Laravel • React • MySQL</h3>
+<h3 align="center">Full Stack Software Developer | Laravel • React • MySQL • Android</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🟢_Open_to_work-Full_Stack_%7C_Laravel_%7C_React-2EA44F?style=for-the-badge" />
+</p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F05340&center=true&vCenter=true&width=650&lines=5%2B+years+building+web+applications;Laravel+%7C+React+%7C+Inertia.js+%7C+MySQL;Migrating+legacy+apps+to+modern+Laravel;Based+in+Trivandrum%2C+Kerala+%F0%9F%8C%B4" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F05340&center=true&vCenter=true&width=650&lines=5%2B+years+building+web+applications;Laravel+%7C+React+%7C+Inertia.js+%7C+MySQL;Offline-first+Android+apps+with+Kotlin;Migrating+legacy+apps+to+modern+Laravel;Based+in+Trivandrum%2C+Kerala+%F0%9F%8C%B4" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,9 +32,11 @@ class Ramprasan extends Developer
     public string $role     = 'Software Developer @ Bodhi Infolabs';
     public string $location = 'Trivandrum, Kerala, India';
     public string $degree   = 'B.Tech CSE — Mohandas College of Engineering and Technology';
+    public bool   $openToWork = true;
 
     public array $backend  = ['Laravel', 'Livewire', 'CodeIgniter', 'Node.js', 'REST APIs'];
     public array $frontend = ['React', 'Inertia.js', 'Vue.js', 'AngularJS', 'Tailwind CSS'];
+    public array $mobile   = ['Kotlin', 'Jetpack Compose', 'Room', 'Hilt'];
     public array $desktop  = ['Electron', 'SQLite (offline-first)'];
 
     public function focus(): string
@@ -45,6 +51,7 @@ class Ramprasan extends Developer
 | Project | What I did | Tech |
 |---|---|---|
 | 🏫 **School ERP** | Enterprise ERP with 25+ modules (admissions, attendance, fees, payroll, transport). Built teacher attendance with geofencing, punch-in/out rules and approval workflows | Laravel 12, React 18, Inertia.js, Spatie RBAC, Reverb, FCM |
+| 🔐 **[Tijori](https://github.com/rramprasan/tijori)** — Offline Document Vault (Android) | Personal app that keeps IDs, insurance, warranties, bills and credit/debit cards on the phone, with expiry and bill-due reminders. Fully offline (no internet permission): encrypted files and database, app lock, card numbers behind a fingerprint/PIN, on-device text recognition, password-protected backups | Kotlin, Jetpack Compose, Room + SQLCipher, Hilt, WorkManager, ML Kit |
 | 📦 **Sales Distribution Platform** — Thirumeni Traders | Full-stack app for orders, inventory, customers and reporting | React, Laravel, MySQL |
 | 🖥️ **Offline Desktop Apps** | Windows desktop apps that work fully offline | Electron, Vue.js, Node.js, SQLite / MongoDB |
 | 🚗 **Vehicle Insurance Portal** | Built from scratch, integrating multiple insurance providers | Laravel, MySQL |
@@ -61,6 +68,10 @@ class Ramprasan extends Developer
   <tr>
     <td align="center"><b>Frontend</b></td>
     <td><img src="https://skillicons.dev/icons?i=react,vue,angular,js,html,css,tailwind,bootstrap,jquery&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>Database</b></td>
@@ -88,6 +99,7 @@ class Ramprasan extends Developer
 - ✅ Role-based access control, real-time features (Reverb) & push notifications (FCM)
 - ✅ Legacy modernisation — Core PHP / Python → Laravel
 - ✅ Offline-first desktop apps with Electron + SQLite
+- ✅ Offline-first, privacy-focused Android apps (Kotlin + Compose, encrypted storage)
 
 ## 📈 Professional Journey
 
@@ -113,6 +125,13 @@ graph LR
   <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=rramprasan&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
+## 💼 Hire Me
+
+I'm **open to Full Stack, Laravel, React and Android roles**, whether remote, hybrid or on-site.
+With 5+ years of experience, I've shipped production ERPs, sales platforms, insurance portals and offline-first desktop and mobile apps.
+
+📬 **rramprasan07@gmail.com**: I usually reply within a day.
+
 ## 🤝 Let's Connect
 
-Always happy to talk about Laravel, React, or interesting projects — reach out at **rramprasan07@gmail.com** 📬
+Always happy to talk about Laravel, React, Android, or interesting projects. Reach out at **rramprasan07@gmail.com** 📬
