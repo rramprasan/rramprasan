@@ -130,7 +130,7 @@ graph LR
 I'm **open to Full Stack, Laravel, React and Android roles**, whether remote, hybrid or on-site.
 With 5+ years of experience, I've shipped production ERPs, sales platforms, insurance portals and offline-first desktop and mobile apps.
 
-📬 **rramprasan07@gmail.com**: I usually reply within a day.
+📬 **ramprasanrp@proton.me**: I usually reply within a day.
 
 ## 🤝 Let's Connect
 
